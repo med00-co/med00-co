@@ -41,7 +41,7 @@
 <a href="https://github.com/med00-co?tab=repositories">
   <img src="https://img.shields.io/badge/GitHub-Repositories-1D2625?style=for-the-badge&logo=github&logoColor=D9B866" alt="GitHub repositories" />
 </a>
-<a href="https://med00-co.github.io/YOUR-REPO-NAME/">
+<a href="https://med00-co.github.io/my-portfolio_idr/">
   <img src="https://img.shields.io/badge/Portfolio-Visit-B8913A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
 
