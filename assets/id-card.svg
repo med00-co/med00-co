@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" role="img" aria-labelledby="t d">
+  <title id="t">Developer access card — Mohamed Id Irrami</title>
+  <desc id="d">Animated identification card of a web developer in training, with a hooded developer illustration, a shield and code symbols.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1D2625" />
+      <stop offset="1" stop-color="#141B1A" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8A6A22" />
+      <stop offset=".45" stop-color="#D9B866" />
+      <stop offset="1" stop-color="#B8913A" />
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6FE3C1" stop-opacity=".32" />
+      <stop offset="1" stop-color="#6FE3C1" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#B9B0B2" stroke-opacity=".07" />
+    </pattern>
+    <clipPath id="panel"><rect x="24" y="24" width="270" height="312" rx="14" /></clipPath>
+
+    <style>
+      text { font-family: 'Courier New', Courier, monospace; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #929AA2; letter-spacing: 2px; }
+      .val { font-size: 14px; fill: #FFFFFF; }
+      .gold { fill: #D9B866; }
+      .mint { fill: #6FE3C1; }
+
+      .row { opacity: 0; animation: rowin .7s ease-out forwards; }
+      @keyframes rowin { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: translateX(0); } }
+
+      .scan { animation: scan 4.5s linear infinite; }
+      @keyframes scan { from { transform: translateY(0); } to { transform: translateY(308px); } }
+
+      .float { animation: float 5s ease-in-out infinite; }
+      .float2 { animation: float 6.5s ease-in-out -2s infinite; }
+      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+
+      .eyes { animation: eyes 4s infinite; }
+      @keyframes eyes { 0%, 92%, 100% { opacity: 1; } 95% { opacity: 0; } }
+
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.8s ease-out infinite; }
+      @keyframes pulse { from { transform: scale(1); opacity: .8; } to { transform: scale(3.2); opacity: 0; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+        .row { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card -->
+  <rect x="1" y="1" width="858" height="358" rx="18" fill="url(#bg)" stroke="url(#gold)" stroke-width="2" />
+  <rect x="1" y="1" width="858" height="358" rx="18" fill="url(#grid)" />
+
+  <!-- Illustration panel -->
+  <g clip-path="url(#panel)">
+    <rect x="24" y="24" width="270" height="312" fill="#101615" />
+    <rect x="24" y="24" width="270" height="312" fill="url(#grid)" />
+    <circle cx="159" cy="205" r="135" fill="url(#glow)" />
+
+    <!-- floating code symbols -->
+    <text class="float gold" x="40" y="72" font-size="22" font-weight="700">&lt;/&gt;</text>
+    <text class="float2 mint" x="234" y="128" font-size="22" font-weight="700">{ }</text>
+    <text class="float2 gold" x="42" y="176" font-size="16" opacity=".7">01101</text>
+    <text class="float mint" x="48" y="232" font-size="16" opacity=".6">#!/bin</text>
+
+    <!-- shield -->
+    <g class="float2">
+      <path d="M246 40 l20 7 v14 c0 13-8 22-20 27 c-12-5-20-14-20-27 v-14z" fill="#141B1A" stroke="#D9B866" stroke-width="1.8" />
+      <path d="M237 62 l7 7 l12-13" fill="none" stroke="#6FE3C1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- developer (hoodie) -->
+    <path d="M60 336 C60 262 104 232 159 232 C214 232 258 262 258 336 Z" fill="#243231" stroke="#3A5154" stroke-width="1.5" />
+    <path d="M112 188 C112 132 134 104 159 104 C184 104 206 132 206 188 C206 214 186 232 159 232 C132 232 112 214 112 188 Z" fill="#0F1514" stroke="#3A5154" stroke-width="1.5" />
+    <ellipse cx="159" cy="192" rx="31" ry="34" fill="#070B0A" />
+    <g class="eyes">
+      <rect x="143" y="186" width="10" height="4" rx="2" fill="#6FE3C1" />
+      <rect x="165" y="186" width="10" height="4" rx="2" fill="#6FE3C1" />
+    </g>
+    <path d="M150 228 v12 M168 228 v12" stroke="#B8913A" stroke-width="2" stroke-linecap="round" />
+    <ellipse cx="159" cy="252" rx="62" ry="18" fill="url(#glow)" />
+
+    <!-- laptop (back view) -->
+    <rect x="96" y="256" width="126" height="90" rx="7" fill="#1D2625" stroke="#D9B866" stroke-width="1.5" />
+    <rect x="104" y="264" width="110" height="3" rx="1.5" fill="#6FE3C1" opacity=".6" />
+    <text class="gold" x="159" y="312" text-anchor="middle" font-size="20" font-weight="700">&lt;/&gt;</text>
+
+    <!-- scanner -->
+    <g class="scan">
+      <rect x="24" y="24" width="270" height="22" fill="#6FE3C1" opacity=".06" />
+      <rect x="24" y="24" width="270" height="2" fill="#6FE3C1" opacity=".55" />
+    </g>
+  </g>
+  <rect x="24" y="24" width="270" height="312" rx="14" fill="none" stroke="#B8913A" stroke-opacity=".45" />
+
+  <!-- Divider -->
+  <path d="M312 30 V330" stroke="#B8913A" stroke-opacity=".25" />
+
+  <!-- Header + chip -->
+  <text class="lbl gold" x="336" y="52">// DEVELOPER ACCESS CARD</text>
+  <g transform="translate(776 34)">
+    <rect width="48" height="38" rx="7" fill="url(#gold)" />
+    <path d="M0 13h48M0 25h48M16 0v38M32 0v38" stroke="#141B1A" stroke-opacity=".45" />
+  </g>
+
+  <!-- Name -->
+  <text class="serif" x="336" y="100" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="1.5">MOHAMED ID IRRAMI</text>
+  <path d="M336 116 H836" stroke="url(#gold)" stroke-width="1.5" />
+
+  <!-- Terminal line -->
+  <text class="mint" x="336" y="144" font-size="14">$ whoami</text>
+  <rect class="blink mint" x="412" y="133" width="8" height="14" />
+
+  <!-- Info rows -->
+  <g class="row" style="animation-delay:.3s">
+    <text class="lbl" x="336" y="174">ROLE</text>
+    <text class="val" x="440" y="174">Full-Stack Developer in training</text>
+  </g>
+  <g class="row" style="animation-delay:.6s">
+    <text class="lbl" x="336" y="198">BASE</text>
+    <text class="val" x="440" y="198">YouCode · UM6P Safi, Morocco</text>
+  </g>
+  <g class="row" style="animation-delay:.9s">
+    <text class="lbl" x="336" y="222">STACK</text>
+    <text class="val" x="440" y="222">HTML5 · Tailwind CSS · JavaScript</text>
+  </g>
+  <g class="row" style="animation-delay:1.2s">
+    <text class="lbl" x="336" y="246">LEARNING</text>
+    <text class="val" x="440" y="246">PHP · Laravel · React · Docker</text>
+  </g>
+  <g class="row" style="animation-delay:1.5s">
+    <text class="lbl" x="336" y="270">FOCUS</text>
+    <text class="val" x="440" y="270">Web Dev · Full-Stack · Cybersecurity</text>
+  </g>
+  <g class="row" style="animation-delay:1.8s">
+    <text class="lbl" x="336" y="294">LANGS</text>
+    <text class="val" x="440" y="294">Arabic · French · English</text>
+  </g>
+  <g class="row" style="animation-delay:2.1s">
+    <text class="lbl" x="336" y="318">STATUS</text>
+    <circle cx="446" cy="314" r="4" fill="#6FE3C1" />
+    <circle class="pulse" cx="446" cy="314" r="4" fill="#6FE3C1" />
+    <text class="val mint" x="462" y="318">Open to internship · May 2027</text>
+  </g>
+
+  <!-- Barcode + ID -->
+  <path d="M336 342 H600" stroke="#B9B0B2" stroke-opacity=".5" stroke-width="12" stroke-dasharray="2 3 6 2 1 4 3 2 5 3 2 2 7 3 1 3" />
+  <text class="lbl" x="836" y="346" text-anchor="end">ID · MIR-2026-DEV</text>
+</svg>
